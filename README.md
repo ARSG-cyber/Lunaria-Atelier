@@ -159,10 +159,4 @@ Before deployment, update social images, domain metadata, contact information, a
 
 The website uses modern HTML, CSS, and JavaScript features and is intended for current versions of Chrome, Edge, Firefox, and Safari.
 
-## Maintainer
 
-**Lunaria Atelier Web Experience**
-
-## License
-
-No license has been specified for this repository. Add a license file before distributing or using this project outside your organization.
